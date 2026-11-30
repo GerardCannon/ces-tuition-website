@@ -22,6 +22,17 @@ const curriculaLinks = [
   { label: 'American curriculum', href: '/curricula/american/' },
 ]
 
+// Live subject pages only. Two columns of 44px tap targets on phones, a plain list from md up.
+const subjectLinks = [
+  { label: 'Maths', href: '/igcse-gcse-maths-tutor/' },
+  { label: 'IB Maths', href: '/ib-maths-tutor/' },
+  { label: 'English', href: '/english-tutor/' },
+  { label: 'Chemistry', href: '/chemistry-tutor/' },
+  { label: 'Physics', href: '/physics-tutor/' },
+  { label: 'Biology', href: '/biology-tutor/' },
+  { label: 'Economics', href: '/economics-tutor/' },
+]
+
 export function Footer({ sectionBase = '' }: { sectionBase?: string }) {
   const whatsappHref = useWhatsappLink()
   const page = useAnalyticsPage()
@@ -62,6 +73,16 @@ export function Footer({ sectionBase = '' }: { sectionBase?: string }) {
               {curriculaLinks.map((link) => (
                 <li key={link.href}>
                   <a href={link.href} className="text-primary-foreground hover:underline underline-offset-4">
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="font-bold text-lg mt-8 mb-2 md:mb-4">Subjects</p>
+            <ul className="grid grid-cols-2 gap-x-6 md:grid-cols-1 md:gap-y-3 text-primary-foreground">
+              {subjectLinks.map((link) => (
+                <li key={link.href}>
+                  <a href={link.href} className="flex min-h-11 items-center text-primary-foreground hover:underline underline-offset-4 md:inline md:min-h-0">
                     {link.label}
                   </a>
                 </li>
