@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { LevelEnquiry } from '@/components/LevelEnquiry'
 import { FaqSection, PageSection, PageShell, withVisibleTrialHyphen } from '@/pages/PageShell.tsx'
 import { economicsCrumbs, economicsFaqs } from '@/pages/economicsTutorData.ts'
@@ -120,6 +121,7 @@ export function EconomicsTutor() {
             Edexcel's papers are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Economics/2017/Specification%20and%20SAMS/international-gcse-spec-9781446942789.pdf" target="_blank" rel="noopener" className={linkClass}>International GCSE Economics specification</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-economics-0455/" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE Economics (0455)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-economics-9214/" target="_blank" rel="noopener" className={linkClass}>International GCSE Economics (9214)</a> page.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="economics" />
       </PageSection>
 
       <PageSection id="a-level-economics" title="International A Level economics">
@@ -144,6 +146,7 @@ export function EconomicsTutor() {
             Edexcel's units are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Economics/2018/Specification-and-Sample-Assessment/International-A-Level-Economics-spec.pdf" target="_blank" rel="noopener" className={linkClass}>International A Level Economics specification</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-economics-9708/" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS and A Level Economics (9708)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-economics-9640/" target="_blank" rel="noopener" className={linkClass}>International AS and A-level Economics (9640)</a> page.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="economics" />
       </PageSection>
 
       <PageSection id="ib-economics" title="IB economics (MYP and Diploma)" muted>
@@ -159,6 +162,7 @@ export function EconomicsTutor() {
             The IB describes the course on its <a href="https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/economics/" target="_blank" rel="noopener" className={linkClass}>Diploma Programme economics</a> page.
           </p>
         </div>
+        <AssessAsk level="ib" subject="economics" />
       </PageSection>
 
       <PageSection title="Where to begin">

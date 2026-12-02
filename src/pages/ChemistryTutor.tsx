@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { LevelEnquiry } from '@/components/LevelEnquiry'
 import { FaqSection, PageSection, PageShell, withVisibleTrialHyphen } from '@/pages/PageShell.tsx'
 import { chemistryCrumbs, chemistryFaqs } from '@/pages/chemistryTutorData.ts'
@@ -86,6 +87,7 @@ export function ChemistryTutor() {
             The times, marks and weightings are in the <a href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/chemistry-guide.pdf" target="_blank" rel="noopener" className={linkClass}>IB chemistry guide</a> (first assessment 2025).
           </p>
         </div>
+        <AssessAsk level="ib" subject="chemistry" />
       </PageSection>
 
       <PageSection id="igcse-chemistry" title="IGCSE chemistry">
@@ -110,6 +112,7 @@ export function ChemistryTutor() {
             Edexcel's routes are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/General/pearson-edexcel-international-gcse-science-guide.pdf" target="_blank" rel="noopener" className={linkClass}>Pearson International GCSE science guide</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-chemistry-0620/" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE Chemistry (0620)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-chemistry-9202/" target="_blank" rel="noopener" className={linkClass}>International GCSE Chemistry (9202)</a> page.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="chemistry" />
       </PageSection>
 
       <PageSection id="a-level-chemistry" title="International A Level chemistry" muted>
@@ -137,6 +140,7 @@ export function ChemistryTutor() {
             Edexcel's units are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Specification-and-Sample-Assessment/International-A-Level-Chemistry-Spec.pdf" target="_blank" rel="noopener" className={linkClass}>International A Level Chemistry specification</a>. Cambridge's papers are in the <a href="https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS and A Level Chemistry syllabus</a> for 2025 to 2027. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-chemistry-9620/" target="_blank" rel="noopener" className={linkClass}>International AS and A-level Chemistry (9620)</a> page.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="chemistry" />
       </PageSection>
 
       <PageSection title="Levels we teach">
