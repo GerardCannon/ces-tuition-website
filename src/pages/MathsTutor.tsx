@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { WhatsappLogo } from '@phosphor-icons/react'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
@@ -171,6 +172,7 @@ export function MathsTutor() {
             Edexcel’s papers are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf" target="_blank" rel="noopener" className={linkClass}>International GCSE Mathematics A specification</a>. Cambridge’s papers are in the <a href="https://www.cambridgeinternational.org/Images/662466-2025-2027-syllabus.pdf" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE Mathematics (0580) syllabus</a>. OxfordAQA’s papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-mathematics-9260/" target="_blank" rel="noopener" className={linkClass}>International GCSE Mathematics (9260)</a> page.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="maths" />
       </PageSection>
 
       <PageSection id="a-level-maths" title="International A Level maths" muted>
@@ -195,6 +197,7 @@ export function MathsTutor() {
             Edexcel’s units are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf" target="_blank" rel="noopener" className={linkClass}>International A Level Mathematics specification</a>. Cambridge’s papers are in the <a href="https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS & A Level Mathematics (9709) syllabus</a>. OxfordAQA’s papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-mathematics-9660/" target="_blank" rel="noopener" className={linkClass}>International AS and A Level Mathematics (9660)</a> page.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="maths" />
       </PageSection>
 
       <PageSection

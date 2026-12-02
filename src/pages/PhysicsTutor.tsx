@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { LevelEnquiry } from '@/components/LevelEnquiry'
 import { FaqSection, PageSection, PageShell, withVisibleTrialHyphen } from '@/pages/PageShell.tsx'
 import { physicsCrumbs, physicsFaqs } from '@/pages/physicsTutorData.ts'
@@ -114,6 +115,7 @@ export function PhysicsTutor() {
             Edexcel's routes are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/General/pearson-edexcel-international-gcse-science-guide.pdf" target="_blank" rel="noopener" className={linkClass}>Pearson International GCSE science guide</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-physics-0625/" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE Physics (0625)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-physics-9203/" target="_blank" rel="noopener" className={linkClass}>International GCSE Physics (9203)</a> page.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="physics" />
       </PageSection>
 
       <PageSection id="a-level-physics" title="International A Level physics" muted>
@@ -138,6 +140,7 @@ export function PhysicsTutor() {
             Edexcel's units are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Physics/2018/Specification%20and%20Sample%20Assessment/9781446957783_IAL_Physics_Iss3.pdf" target="_blank" rel="noopener" className={linkClass}>International A Level Physics specification</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS & A Level Physics (9702)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-physics-9630/" target="_blank" rel="noopener" className={linkClass}>International AS and A-level Physics (9630)</a> page.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="physics" />
       </PageSection>
 
       <PageSection id="ib-physics" title="IB physics (MYP and Diploma)">
@@ -156,6 +159,7 @@ export function PhysicsTutor() {
             The times and weightings are in the <a href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/physics-guide.pdf" target="_blank" rel="noopener" className={linkClass}>IB physics guide</a> (first assessment 2025) and the IB's <a href="https://ibo.org/globalassets/new-structure/recognition/pdfs/dp_sciences_physics_subject-brief_jan_2022_e.pdf" target="_blank" rel="noopener" className={linkClass}>Sciences: Physics subject brief</a>.
           </p>
         </div>
+        <AssessAsk level="ib" subject="physics" />
       </PageSection>
 
       <FaqSection items={withVisibleTrialHyphen(physicsFaqs)} />

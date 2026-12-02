@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { LevelEnquiry } from '@/components/LevelEnquiry'
 import { FaqSection, PageSection, PageShell, withVisibleTrialHyphen } from '@/pages/PageShell.tsx'
 import { englishCrumbs, englishFaqs } from '@/pages/englishTutorData.ts'
@@ -113,6 +114,7 @@ export function EnglishTutor() {
             Edexcel's papers are on the <a href="https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-english-language-a-2016.html" target="_blank" rel="noopener" className={linkClass}>International GCSE English Language A</a>, <a href="https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-english-language-b-2016.html" target="_blank" rel="noopener" className={linkClass}>English Language B</a> and <a href="https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-english-literature-2016.html" target="_blank" rel="noopener" className={linkClass}>English Literature</a> pages. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-first-language-0500/" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE First Language English (0500)</a> and <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/english-literature-0475/" target="_blank" rel="noopener" className={linkClass}>Literature in English (0475)</a> pages. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-english-language-9270/" target="_blank" rel="noopener" className={linkClass}>International GCSE English Language (9270)</a> and <a href="https://www.oxfordaqa.com/qualification/international-gcse-english-literature-9275/" target="_blank" rel="noopener" className={linkClass}>English Literature (9275)</a> pages.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="English" />
       </PageSection>
 
       <PageSection id="a-level-english" title="International A Level English">
@@ -137,6 +139,7 @@ export function EnglishTutor() {
             Edexcel's units are on the <a href="https://qualifications.pearson.com/en/qualifications/edexcel-international-advanced-levels/english-language-2015.html" target="_blank" rel="noopener" className={linkClass}>International A Level English Language</a> and <a href="https://qualifications.pearson.com/en/qualifications/edexcel-international-advanced-levels/english-literature-2015.html" target="_blank" rel="noopener" className={linkClass}>English Literature</a> pages. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-english-language-9093/" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS and A Level English Language (9093)</a>, <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-english-literature-9695/" target="_blank" rel="noopener" className={linkClass}>Literature in English (9695)</a> and <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-english-language-and-literature-as-level-only-8695/" target="_blank" rel="noopener" className={linkClass}>AS Level Language and Literature in English (8695)</a> pages. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-english-language-9670/" target="_blank" rel="noopener" className={linkClass}>International AS and A Level English Language (9670)</a> and <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-english-literature-9675/" target="_blank" rel="noopener" className={linkClass}>English Literature (9675)</a> pages.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="English" />
       </PageSection>
 
       <PageSection id="ib-english" title="IB English (MYP and Diploma)">
@@ -161,6 +164,7 @@ export function EnglishTutor() {
             Language and Literature assessment is set out in the IB Language A: language and literature guide (first assessment 2026). The courses are described on the IB Language A: language and literature and Language A: literature pages.
           </p>
         </div>
+        <AssessAsk level="ib" subject="English" />
       </PageSection>
 
       <PageSection title="Where to begin" muted>

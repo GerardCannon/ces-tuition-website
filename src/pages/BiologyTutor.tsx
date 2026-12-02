@@ -1,3 +1,4 @@
+import { AssessAsk } from '@/components/AssessAsk'
 import { LevelEnquiry } from '@/components/LevelEnquiry'
 import { FaqSection, PageSection, PageShell, withVisibleTrialHyphen } from '@/pages/PageShell.tsx'
 import { biologyCrumbs, biologyFaqs } from '@/pages/biologyTutorData.ts'
@@ -108,6 +109,7 @@ export function BiologyTutor() {
             The paper times and weightings are in the <a href="https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/biology-guide.pdf" target="_blank" rel="noopener" className={linkClass}>IB biology guide</a> (first assessment 2025).
           </p>
         </div>
+        <AssessAsk level="ib" subject="biology" />
       </PageSection>
 
       <PageSection id="igcse-biology" title="IGCSE biology for UAE students" muted>
@@ -123,6 +125,7 @@ export function BiologyTutor() {
             Edexcel's routes are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/General/pearson-edexcel-international-gcse-science-guide.pdf" target="_blank" rel="noopener" className={linkClass}>Pearson International GCSE science guide</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/" target="_blank" rel="noopener" className={linkClass}>Cambridge IGCSE Biology (0610)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-gcse-biology-9201/" target="_blank" rel="noopener" className={linkClass}>International GCSE Biology (9201)</a> page.
           </p>
         </div>
+        <AssessAsk level="igcse" subject="biology" />
       </PageSection>
 
       <PageSection id="a-level-biology" title="International A Level biology">
@@ -147,6 +150,7 @@ export function BiologyTutor() {
             Edexcel's units are in the <a href="https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Biology/2018/Specification-and-Sample-Assessment/International-A-Level-Biology-Spec.pdf" target="_blank" rel="noopener" className={linkClass}>International A Level Biology specification</a>. Cambridge's papers are on the <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-biology-9700/" target="_blank" rel="noopener" className={linkClass}>Cambridge International AS and A Level Biology (9700)</a> page. OxfordAQA's papers are on the <a href="https://www.oxfordaqa.com/qualification/international-as-and-a-level-biology-9610/" target="_blank" rel="noopener" className={linkClass}>International AS and A-level Biology (9610)</a> page.
           </p>
         </div>
+        <AssessAsk level="alevel" subject="biology" />
       </PageSection>
 
       <FaqSection items={withVisibleTrialHyphen(biologyFaqs)} />
