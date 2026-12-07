@@ -177,6 +177,20 @@ export function Services() {
                         </a>
                       </li>
                     ))}
+                    {service.title === 'IB' ? (
+                      <li>
+                        <a href="/chemistry-tutor/#ib-chemistry" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IB chemistry tutor</a>
+                        {', '}
+                        <a href="/physics-tutor/#ib-physics" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IB physics tutor</a>
+                        {', '}
+                        <a href="/biology-tutor/#ib-biology" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IB biology tutor</a>
+                        {', '}
+                        <a href="/english-tutor/#ib-english" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IB English</a>
+                        {' and '}
+                        <a href="/economics-tutor/#ib-economics" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IB economics</a>
+                        {' tutors'}
+                      </li>
+                    ) : null}
                     {service.title === 'British curriculum: IGCSE and International A Level' ? (
                       <li>
                         <a href="/chemistry-tutor/#igcse-chemistry" className="font-semibold text-foreground underline underline-offset-4 hover:text-primary">IGCSE chemistry tutor</a>
