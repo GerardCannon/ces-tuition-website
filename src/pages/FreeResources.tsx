@@ -3,10 +3,9 @@ import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import { freeDownloadClick, freeYearClick, whatsappClick } from '@/lib/goatcounter'
 import { whatsappUrl } from '@/lib/whatsappUrl.ts'
-import { PageSection, PageShell } from '@/pages/PageShell.tsx'
+import { PageShell } from '@/pages/PageShell.tsx'
 import { SectionTitle } from '@/lib/headingAccent'
 import {
-  SHOW_COMING_SOON,
   THUMB_HEIGHT,
   THUMB_WIDTH,
   examBoardsLabel,
@@ -107,7 +106,6 @@ function ResourceCard({ resource }: { resource: FreeResource }) {
 export function FreeResources() {
   const filledStages = stages
     .map((stage) => ({ ...stage, filled: stage.years.filter((year) => resourcesForYear(year).length > 0) }))
-  const menuStages = filledStages.filter((stage) => SHOW_COMING_SOON || stage.filled.length > 0)
   const heroYears = filledStages.flatMap((stage) => stage.filled)
 
   return (
@@ -150,35 +148,19 @@ export function FreeResources() {
     >
       <section id="downloads" className="scroll-mt-28 py-16 md:py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <nav aria-labelledby="jump-heading" className="mx-auto mb-14 max-w-4xl rounded-xl border border-border bg-card p-6">
-            <h2 id="jump-heading" className="text-xl font-bold text-foreground mb-4">
-              Jump to a year
+          <nav aria-labelledby="fr-subject-pages-heading" className="mx-auto mb-14 max-w-4xl rounded-xl border border-border bg-card p-6">
+            <h2 id="fr-subject-pages-heading" className="text-xl font-bold text-foreground mb-4">
+              Our subject pages
             </h2>
-            <div className="grid gap-5 md:grid-cols-3">
-              {menuStages.map((stage) => (
-                <div key={stage.id}>
-                  <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">{stage.title}</p>
-                  <ul className="flex flex-col gap-1">
-                    {stage.years
-                      .filter((year) => SHOW_COMING_SOON || stage.filled.includes(year))
-                      .map((year) =>
-                        stage.filled.includes(year) ? (
-                          <li key={year}>
-                            <a href={`#${yearAnchor(year)}`} {...freeYearClick(year, 'jump')} className={`${linkClass} inline-flex min-h-8 items-center`}>
-                              {yearLabel(year)}
-                            </a>
-                          </li>
-                        ) : (
-                          <li key={year} className="inline-flex min-h-8 items-center text-base text-muted-foreground">
-                            {yearLabel(year)}
-                            <span className="ml-2 rounded-full bg-muted px-2 py-0.5 text-xs font-medium">Coming soon</span>
-                          </li>
-                        ),
-                      )}
-                  </ul>
-                </div>
+            <ul className="flex flex-wrap gap-x-6 gap-y-3">
+              {subjectLinks.map((link) => (
+                <li key={link.href}>
+                  <a href={link.href} className={`${linkClass} inline-flex min-h-8 items-center`}>
+                    {link.label}
+                  </a>
+                </li>
               ))}
-            </div>
+            </ul>
           </nav>
 
           {filledStages
@@ -207,17 +189,6 @@ export function FreeResources() {
         </div>
       </section>
 
-      <PageSection title="Our subject pages" muted>
-        <ul className="flex flex-wrap gap-x-6 gap-y-3">
-          {subjectLinks.map((link) => (
-            <li key={link.href}>
-              <a href={link.href} className={`${linkClass} inline-flex min-h-8 items-center`}>
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </PageSection>
     </PageShell>
   )
 }
