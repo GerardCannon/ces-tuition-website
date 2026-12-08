@@ -456,6 +456,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-9-similarity-and-enlargement.webp',
     added: '2026-11-26',
   },
+  {
+    slug: 'year-7-sequences',
+    title: 'Year 7 Sequences',
+    year: 7,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 11 to 12.',
+    inside:
+      'Inside: key ideas and 28 questions on term-to-term rules, continuing sequences, generating sequences from a first term and rule or from the nth term, finding the nth term of linear sequences (including decreasing sequences), using the nth term to find a term, checking whether a number is in a sequence, missing terms, pattern problems (straw octagons and coloured counters), square, triangular and Fibonacci-type sequences, and reasoning. Full answers on page 3.',
+    pages: 3,
+    sizeLabel: '0.3 MB',
+    file: '/downloads/year-7-sequences-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-7-sequences.webp',
+    added: '2026-12-08',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
