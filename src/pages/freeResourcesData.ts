@@ -470,6 +470,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-7-sequences.webp',
     added: '2026-12-08',
   },
+  {
+    slug: 'year-8-probability',
+    title: 'Year 8 Probability',
+    year: 8,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 12 to 13.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on the probability scale, equally likely outcomes, the complement P(not A) = 1 − P(A), listing outcomes for two events, experimental probability (relative frequency), expected frequency and reasoning. Full answers on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-8-probability-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-8-probability.webp',
+    added: '2026-12-09',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
