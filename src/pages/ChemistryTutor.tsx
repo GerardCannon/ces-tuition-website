@@ -71,6 +71,25 @@ export function ChemistryTutor() {
         </div>
       </PageSection>
 
+      <PageSection title="Levels we teach">
+        <p>
+          We teach chemistry at <a href="/curricula/british/" className={linkClass}>IGCSE</a> and A-level, and in the IB MYP and Diploma Programme (DP).
+        </p>
+        <p>
+          At IGCSE we teach Edexcel International GCSE, Cambridge IGCSE and OxfordAQA International GCSE chemistry, and at A-level we teach Edexcel International A Level, Cambridge International AS and A Level, and OxfordAQA International AS and A Level chemistry. We also teach IB chemistry in the MYP and the Diploma Programme.
+        </p>
+        <LevelEnquiry
+          levels={[
+            { id: 'igcse-gcse', label: 'IGCSE chemistry' },
+            { id: 'alevel', label: 'A-level chemistry' },
+            { id: 'ib', label: 'IB chemistry' },
+          ]}
+        />
+        <p>
+          We also teach the other sciences, <a href="/physics-tutor/" className={linkClass}>physics</a> and <a href="/biology-tutor/" className={linkClass}>biology</a>, as well as <a href="/igcse-gcse-maths-tutor/" className={linkClass}>maths</a>, <a href="/english-tutor/" className={linkClass}>English</a> and <a href="/economics-tutor/" className={linkClass}>economics</a>.
+        </p>
+      </PageSection>
+
       <PageSection id="ib-chemistry" title="IB chemistry (MYP and Diploma)" muted>
         <p>
           We teach IB chemistry in the MYP and in the Diploma Programme, where we cover both Higher Level and Standard Level.
@@ -141,25 +160,6 @@ export function ChemistryTutor() {
           </p>
         </div>
         <AssessAsk level="alevel" subject="chemistry" />
-      </PageSection>
-
-      <PageSection title="Levels we teach">
-        <p>
-          We teach chemistry at <a href="/curricula/british/" className={linkClass}>IGCSE</a> and A-level, and in the IB MYP and Diploma Programme (DP).
-        </p>
-        <p>
-          At IGCSE we teach Edexcel International GCSE, Cambridge IGCSE and OxfordAQA International GCSE chemistry, and at A-level we teach Edexcel International A Level, Cambridge International AS and A Level, and OxfordAQA International AS and A Level chemistry. We also teach IB chemistry in the MYP and the Diploma Programme.
-        </p>
-        <LevelEnquiry
-          levels={[
-            { id: 'igcse-gcse', label: 'IGCSE chemistry' },
-            { id: 'alevel', label: 'A-level chemistry' },
-            { id: 'ib', label: 'IB chemistry' },
-          ]}
-        />
-        <p>
-          We also teach the other sciences, <a href="/physics-tutor/" className={linkClass}>physics</a> and <a href="/biology-tutor/" className={linkClass}>biology</a>, as well as <a href="/igcse-gcse-maths-tutor/" className={linkClass}>maths</a>, <a href="/english-tutor/" className={linkClass}>English</a> and <a href="/economics-tutor/" className={linkClass}>economics</a>.
-        </p>
       </PageSection>
 
       <FaqSection
