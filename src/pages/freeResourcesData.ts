@@ -484,6 +484,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-8-probability.webp',
     added: '2026-12-09',
   },
+  {
+    slug: 'year-9-surface-area-and-volume',
+    title: 'Year 9 Surface Area and Volume',
+    year: 9,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 13 to 14.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on the volume of cuboids and prisms, the surface area of cuboids and prisms from their faces and nets (including an open box), cylinders (volume, curved and total surface area, and the net of a cylinder), converting units of volume (cm³, m³ and litres), and reasoning. Full answers on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-9-surface-area-and-volume-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-9-surface-area-and-volume.webp',
+    added: '2026-12-11',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
