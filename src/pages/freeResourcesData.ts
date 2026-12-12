@@ -498,6 +498,21 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-9-surface-area-and-volume.webp',
     added: '2026-12-11',
   },
+  {
+    slug: 'year-10-pythagoras-and-right-angled-trigonometry',
+    title: 'Year 10 Pythagoras and Right-angled Trigonometry',
+    year: 10,
+    subject: 'Maths',
+    examBoards: ['Cambridge', 'Edexcel', 'OxfordAQA'],
+    note: 'IGCSE Maths.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on Pythagoras\' theorem (finding the hypotenuse or a shorter side, a diagonal path across a lawn, the perimeter of a right-angled triangle), finding a side with sin, cos or tan, finding an angle with the inverse ratios (including a base angle of an isosceles triangle and the angle between a rectangle\'s diagonal and its longer side), problems in context such as ramps, a tower, a support wire, a cliff and buoy, a kite and an escalator, and Gold problems that combine Pythagoras and trigonometry (including two-position elevation and two-boat depression problems). Full answers on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-10-pythagoras-and-right-angled-trigonometry-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-10-pythagoras-and-right-angled-trigonometry.webp',
+    added: '2026-12-12',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
