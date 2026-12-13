@@ -513,6 +513,21 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-10-pythagoras-and-right-angled-trigonometry.webp',
     added: '2026-12-12',
   },
+  {
+    slug: 'year-11-algebraic-fractions',
+    title: 'Year 11 Algebraic Fractions',
+    year: 11,
+    subject: 'Maths',
+    examBoards: ['Cambridge', 'Edexcel', 'OxfordAQA'],
+    note: 'IGCSE Maths.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on simplifying algebraic fractions by cancelling common factors, adding, subtracting, multiplying and dividing with number denominators, factorising quadratics to simplify, adding and subtracting with x in the denominator, and solving equations with algebraic fractions (including one that leads to a quadratic), with a reasoning question and a speed problem. Full answers and working on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-11-algebraic-fractions-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-11-algebraic-fractions.webp',
+    added: '2026-12-13',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
