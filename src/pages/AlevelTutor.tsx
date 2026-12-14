@@ -15,7 +15,7 @@ export function AlevelTutor() {
           Many families in the UAE choose A-levels for the final two years of school. If your child is finding a subject difficult, or simply wants to feel more confident, we can help.
         </p>
       }
-      ctaTitle="Book your free 30‑minute trial"
+      ctaTitle="Book your free 1‑hour trial"
       ctaBody={
         <p>
           Send us your child's subject, year group and exam board on WhatsApp. We reply within the hour.
@@ -33,7 +33,7 @@ export function AlevelTutor() {
           Lessons last one or two hours, whichever suits you, and are scheduled through our app.
         </p>
         <p>
-          To get started, simply message us on WhatsApp and we'll arrange a free 30‑minute trial lesson, so we can put your mind at ease.
+          To get started, simply message us on WhatsApp and we'll arrange a free 1‑hour trial lesson, so we can put your mind at ease.
         </p>
         <p>
           Lessons typically follow what your child is learning at school. Some parents come to us after a disappointing grade; others want their child to feel better prepared for an upcoming test, or to get ready for their exams.

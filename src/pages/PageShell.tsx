@@ -42,8 +42,8 @@ export type FaqItem = { question: string; answer: ReactNode }
 // source strings, which keep the ordinary hyphen.
 export function withVisibleTrialHyphen<T extends FaqItem>(items: readonly T[]): T[] {
   return items.map((item) => {
-    if (typeof item.answer !== 'string' || !item.answer.includes('30-minute')) return item
-    return { ...item, answer: item.answer.split('30-minute').join('30\u2011minute') }
+    if (typeof item.answer !== 'string' || !item.answer.includes('1-hour trial')) return item
+    return { ...item, answer: item.answer.split('1-hour trial').join('1\u2011hour trial') }
   })
 }
 
@@ -155,7 +155,7 @@ export function PageShell({
                 </div>
               )}
               <p className="text-sm sm:text-base text-white leading-relaxed text-balance max-w-2xl mx-auto">
-                We reply within the hour. Your free 30‑minute trial is with a UK‑trained specialist.
+                We reply within the hour. Your free 1‑hour trial is with a UK‑trained specialist.
               </p>
               <QuickChatLink placement={routeId} tone="on-primary" />
             </div>
@@ -169,7 +169,7 @@ export function PageShell({
         <section className="py-16 md:py-24 bg-primary text-primary-foreground">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center space-y-6">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white text-balance">
-              <Accent text={ctaTitle} word="free 30‑minute trial" tone="gold" />
+              <Accent text={ctaTitle} word="free 1‑hour trial" tone="gold" />
             </h2>
             <div className="text-base sm:text-lg text-white leading-relaxed space-y-4">
               {ctaBody}

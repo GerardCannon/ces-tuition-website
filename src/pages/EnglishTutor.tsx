@@ -16,7 +16,7 @@ export function EnglishTutor() {
           Strong reading and writing help in every subject, not only in English lessons. If your child is finding English difficult, or simply wants to feel more confident, we can help.
         </p>
       }
-      ctaTitle="Book your free 30‑minute trial"
+      ctaTitle="Book your free 1‑hour trial"
       ctaBody={
         <p>
           Send us your child's year group and exam board on WhatsApp. We reply within the hour.
@@ -34,7 +34,7 @@ export function EnglishTutor() {
           Lessons last one or two hours, whichever suits you, and are scheduled through our app.
         </p>
         <p>
-          To get started, simply message us on WhatsApp and we'll arrange a free 30‑minute trial lesson, so we can put your mind at ease.
+          To get started, simply message us on WhatsApp and we'll arrange a free 1‑hour trial lesson, so we can put your mind at ease.
         </p>
         <p>
           Lessons follow what your child is studying at school. If they're stuck on a piece of homework, we'll always start by working through it together. You can follow your child's progress in our app.
