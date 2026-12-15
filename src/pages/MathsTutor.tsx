@@ -41,7 +41,7 @@ export function MathsTutor() {
           Maths is often the subject parents worry about most. Our lessons follow the course your child is studying at school, whether they need to catch up or want to aim for a higher grade.
         </p>
       }
-      ctaTitle="Book your free 30‑minute trial"
+      ctaTitle="Book your free 1‑hour trial"
       ctaBody={
         <p>
           Send us your child’s year group and exam board on WhatsApp. We reply within the hour.
@@ -59,7 +59,7 @@ export function MathsTutor() {
           Lessons last one or two hours, whichever suits you, and are scheduled through our app.
         </p>
         <p>
-          To get started, simply message us on WhatsApp and we’ll arrange a free 30‑minute trial lesson, so we can put your mind at ease.
+          To get started, simply message us on WhatsApp and we’ll arrange a free 1‑hour trial lesson, so we can put your mind at ease.
         </p>
         <p>
           We focus on the topics your child is covering at school. If they’re struggling with algebra, or losing marks on exam questions, that’s where we start. If there are gaps from earlier years, we’ll help fill them before the class moves on.

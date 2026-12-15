@@ -32,7 +32,7 @@ export function Hero() {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-white leading-relaxed max-w-2xl mx-auto">
-            IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 30‑minute trial.
+            IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 1‑hour trial.
           </p>
 
           <ReviewMention>38 five-star reviews on MyPrivateTutor</ReviewMention>
@@ -59,7 +59,7 @@ export function Hero() {
             </Button>
           </div>
           <p className="text-sm sm:text-base text-white leading-relaxed text-balance max-w-2xl mx-auto">
-            We reply within the hour. Your free 30‑minute trial is with a UK‑trained specialist.
+            We reply within the hour. Your free 1‑hour trial is with a UK‑trained specialist.
           </p>
           <HomeSubjectPicker />
           <RematchLine tone="on-primary" />

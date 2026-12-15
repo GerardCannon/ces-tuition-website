@@ -168,18 +168,18 @@ export const routes: SiteRoute[] = [
     keepJsonLd: true,
     head: {
       title: 'Online tutors in Dubai, Abu Dhabi and the UAE | CES Tuition',
-      description: 'Live one-to-one online tuition in Dubai, Abu Dhabi, Sharjah and the UAE: IGCSE, A-level, IB MYP and DP, and American curriculum. Free 30-minute trial.',
+      description: 'Live one-to-one online tuition in Dubai, Abu Dhabi, Sharjah and the UAE: IGCSE, A-level, IB MYP and DP, and American curriculum. Free 1-hour trial.',
       canonical: 'https://www.cestuition.com/',
       ogType: 'website',
       ogUrl: 'https://www.cestuition.com/',
       ogTitle: 'CES Tuition: UK-trained online tutors for UAE families',
-      ogDescription: 'IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 30-minute trial.',
+      ogDescription: 'IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 1-hour trial.',
       ogImage: ogImage('home'),
       ogImageWidth: '1200',
       ogImageHeight: '630',
       twitterCard: 'summary_large_image',
       twitterTitle: 'CES Tuition: UK-trained online tutors for UAE families',
-      twitterDescription: 'IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 30-minute trial.',
+      twitterDescription: 'IGCSE, A-level, IB (MYP and Diploma) and American curriculum tuition, taught live online across all emirates. Free 1-hour trial.',
       twitterImage: ogImage('home'),
       jsonLd: homeJsonLd,
     },
@@ -191,7 +191,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'IGCSE tutor in Dubai, British curriculum | CES Tuition',
-      description: 'One-to-one online IGCSE lessons for families in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 30-minute trial.',
+      description: 'One-to-one online IGCSE lessons for families in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 1-hour trial.',
       path: '/curricula/british/',
       image: ogImage('british-curriculum'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(britishFaqs, britishCrumbs, canonicalUrl), britishService, '/curricula/british/', canonicalUrl),
@@ -204,7 +204,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online IB tuition (MYP & Diploma), Dubai & UAE | CES Tuition',
-      description: 'One-to-one online tuition for IB MYP and Diploma Programme students in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 30-minute trial.',
+      description: 'One-to-one online tuition for IB MYP and Diploma Programme students in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 1-hour trial.',
       path: '/curricula/ib/',
       image: ogImage('ib'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(ibFaqs, ibCrumbs, canonicalUrl), ibService, '/curricula/ib/', canonicalUrl),
@@ -217,7 +217,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online American curriculum tuition, Dubai & UAE | CES Tuition',
-      description: 'One-to-one online tuition for American curriculum students in Dubai, Abu Dhabi and across the UAE, including SAT prep. Free 30-minute trial on WhatsApp.',
+      description: 'One-to-one online tuition for American curriculum students in Dubai, Abu Dhabi and across the UAE, including SAT prep. Free 1-hour trial on WhatsApp.',
       path: '/curricula/american/',
       image: ogImage('american-curriculum'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(americanFaqs, americanCrumbs, canonicalUrl), americanService, '/curricula/american/', canonicalUrl),
@@ -230,7 +230,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'IGCSE and A-level maths tutor, Dubai | CES Tuition',
-      description: 'One-to-one online maths lessons for IGCSE and A-level students in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 30-minute trial.',
+      description: 'One-to-one online maths lessons for IGCSE and A-level students in Dubai, Abu Dhabi and the UAE, with UK-trained subject specialists. Free 1-hour trial.',
       path: '/igcse-gcse-maths-tutor/',
       image: ogImage('igcse-gcse-maths-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(mathsFaqs, mathsCrumbs, canonicalUrl), mathsService, '/igcse-gcse-maths-tutor/', canonicalUrl),
@@ -243,7 +243,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online A-level tutor in Dubai and Abu Dhabi | CES Tuition',
-      description: 'One-to-one online A-level lessons for Year 12 and 13 students in Dubai, Abu Dhabi and across the UAE, with UK-trained subject specialists. Free 30-minute trial.',
+      description: 'One-to-one online A-level lessons for Year 12 and 13 students in Dubai, Abu Dhabi and across the UAE, with UK-trained subject specialists. Free 1-hour trial.',
       path: '/a-level-tutor/',
       image: ogImage('a-level-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(alevelFaqs, alevelCrumbs, canonicalUrl), alevelService, '/a-level-tutor/', canonicalUrl),
@@ -256,7 +256,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online chemistry tutor Dubai: IGCSE, A-level, IB | CES Tuition',
-      description: 'One-to-one chemistry lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 30-minute trial.',
+      description: 'One-to-one chemistry lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 1-hour trial.',
       path: '/chemistry-tutor/',
       image: ogImage('chemistry-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(chemistryFaqs, chemistryCrumbs, canonicalUrl), chemistryService, '/chemistry-tutor/', canonicalUrl),
@@ -269,7 +269,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online physics tutor Dubai: IGCSE, A-level, IB | CES Tuition',
-      description: 'One-to-one physics lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 30-minute trial.',
+      description: 'One-to-one physics lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 1-hour trial.',
       path: '/physics-tutor/',
       image: ogImage('physics-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(physicsFaqs, physicsCrumbs, canonicalUrl), physicsService, '/physics-tutor/', canonicalUrl),
@@ -282,7 +282,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online biology tutor Dubai: IGCSE, A-level, IB | CES Tuition',
-      description: 'One-to-one biology lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 30-minute trial.',
+      description: 'One-to-one biology lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 1-hour trial.',
       path: '/biology-tutor/',
       image: ogImage('biology-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(biologyFaqs, biologyCrumbs, canonicalUrl), biologyService, '/biology-tutor/', canonicalUrl),
@@ -295,7 +295,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'IGCSE, A-level and IB English tutor, Dubai | CES Tuition',
-      description: 'One-to-one English lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 30-minute trial.',
+      description: 'One-to-one English lessons, live online, for IGCSE, A-level, IB MYP and Diploma students in Dubai, Abu Dhabi and the UAE. Free 1-hour trial.',
       path: '/english-tutor/',
       image: ogImage('english-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(englishFaqs, englishCrumbs, canonicalUrl), englishService, '/english-tutor/', canonicalUrl),
@@ -308,7 +308,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'Online IB maths tutor in Dubai and Abu Dhabi | CES Tuition',
-      description: 'One-to-one online IB maths lessons for MYP and Diploma students in Dubai, Abu Dhabi, Sharjah and the UAE, with UK-trained specialists. Free 30-minute trial.',
+      description: 'One-to-one online IB maths lessons for MYP and Diploma students in Dubai, Abu Dhabi, Sharjah and the UAE, with UK-trained specialists. Free 1-hour trial.',
       path: '/ib-maths-tutor/',
       image: ogImage('ib-maths-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(ibMathsFaqs, ibMathsCrumbs, canonicalUrl), ibMathsService, '/ib-maths-tutor/', canonicalUrl),
@@ -321,7 +321,7 @@ export const routes: SiteRoute[] = [
     sitemap: true,
     head: socialHead({
       title: 'IGCSE, A-level and IB economics tutor, Dubai | CES Tuition',
-      description: 'One-to-one online economics lessons for IGCSE, A-level, IB MYP and DP students in Dubai, Abu Dhabi and the UAE, with UK-trained tutors. Free 30-minute trial.',
+      description: 'One-to-one online economics lessons for IGCSE, A-level, IB MYP and DP students in Dubai, Abu Dhabi and the UAE, with UK-trained tutors. Free 1-hour trial.',
       path: '/economics-tutor/',
       image: ogImage('economics-tutor'),
       jsonLd: withService(faqAndBreadcrumbJsonLd(economicsFaqs, economicsCrumbs, canonicalUrl), economicsService, '/economics-tutor/', canonicalUrl),

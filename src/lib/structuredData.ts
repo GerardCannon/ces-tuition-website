@@ -110,8 +110,8 @@ export const ONLINE_CHANNEL = {
 
 export const TRIAL_OFFER = {
   '@type': 'Offer',
-  name: 'Free 30-minute trial lesson',
-  description: 'A free 30-minute trial lesson, arranged on WhatsApp.',
+  name: 'Free 1-hour trial lesson',
+  description: 'A free 1-hour trial lesson, arranged on WhatsApp.',
 }
 
 export function orgId(absoluteUrl: AbsoluteUrl) {

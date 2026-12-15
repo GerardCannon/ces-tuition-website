@@ -7,8 +7,8 @@ import { Accent } from '@/lib/headingAccent'
 const steps = [
   {
     n: '1',
-    title: 'Book a free 30\u2011minute trial lesson',
-    body: 'Message us on WhatsApp. We reply within the hour and arrange your free 30\u2011minute trial.',
+    title: 'Book a free 1\u2011hour trial lesson',
+    body: 'Message us on WhatsApp. We reply within the hour and arrange your free 1\u2011hour trial.',
   },
   {
     n: '2',

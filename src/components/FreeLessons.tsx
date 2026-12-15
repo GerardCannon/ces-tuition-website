@@ -6,7 +6,7 @@ import { Accent } from '@/lib/headingAccent'
 const FREE_LESSONS_MESSAGE = "Hi, I'd like to know how to earn free lessons with CES."
 
 const FREE_LESSONS_BODY =
-  'Recommend CES to a friend. Each time the student you refer reaches another 10 lessons with us, you get a free lesson, for as long as they keep learning with us. Your friend starts with a free 30\u2011minute trial too.'
+  'Recommend CES to a friend. Each time the student you refer reaches another 10 lessons with us, you get a free lesson, for as long as they keep learning with us. Your friend starts with a free 1\u2011hour trial too.'
 
 export function FreeLessons() {
   return (

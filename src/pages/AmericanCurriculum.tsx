@@ -15,7 +15,7 @@ export function AmericanCurriculum() {
           Many families in the UAE choose a school that follows an American curriculum. If your child is finding a subject difficult, is getting ready for the SAT, or simply wants to feel more confident, we can help.
         </p>
       }
-      ctaTitle="Book your free 30‑minute trial"
+      ctaTitle="Book your free 1‑hour trial"
       ctaBody={
         <p>
           Send us your child's grade and the subject they need help with, or tell us you're asking about the SAT, on WhatsApp. We reply within the hour.
@@ -33,7 +33,7 @@ export function AmericanCurriculum() {
           Lessons last one or two hours, whichever suits you, and are scheduled through our app.
         </p>
         <p>
-          To get started, simply message us on WhatsApp and we'll arrange a free 30‑minute trial lesson, so we can put your mind at ease.
+          To get started, simply message us on WhatsApp and we'll arrange a free 1‑hour trial lesson, so we can put your mind at ease.
         </p>
         <p>
           You can follow your child's progress in our app.
@@ -119,7 +119,7 @@ export function AmericanCurriculum() {
         </p>
         <LevelEnquiry
           heading="Book a free trial for your child's level"
-          line="Choose a level and WhatsApp opens with a message ready to send. Add your child's grade too, if you can. We reply within the hour to arrange your free 30‑minute trial."
+          line="Choose a level and WhatsApp opens with a message ready to send. Add your child's grade too, if you can. We reply within the hour to arrange your free 1‑hour trial."
           levels={[
             { id: 'sat', label: 'SAT preparation' },
             { id: 'maths', label: 'American curriculum maths' },

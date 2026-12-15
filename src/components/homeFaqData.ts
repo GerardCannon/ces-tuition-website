@@ -14,6 +14,6 @@ export const homeFaqs = [
   {
     question: 'How can we earn free lessons?',
     answer:
-      'Recommend CES to a friend. Each time the student you refer reaches another 10 lessons with us, you get a free lesson, for as long as they keep learning with us. Your friend starts with a free 30-minute trial too.',
+      'Recommend CES to a friend. Each time the student you refer reaches another 10 lessons with us, you get a free lesson, for as long as they keep learning with us. Your friend starts with a free 1-hour trial too.',
   },
 ]

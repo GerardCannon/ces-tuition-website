@@ -6,12 +6,12 @@ const REMATCH_FAQ_REST =
 
 export const HOME_REMATCH_FAQ = {
   question: "What if my child doesn't get on with their tutor?",
-  answer: `The 30-minute trial lesson is free. ${REMATCH_FAQ_REST}`,
+  answer: `The 1-hour trial lesson is free. ${REMATCH_FAQ_REST}`,
 }
 
 export function subjectRematchFaq(subject: string) {
   return {
     question: `What if my child doesn't get on with their ${subject} tutor?`,
-    answer: `The 30-minute trial lesson is free. ${REMATCH_FAQ_REST}`,
+    answer: `The 1-hour trial lesson is free. ${REMATCH_FAQ_REST}`,
   }
 }
