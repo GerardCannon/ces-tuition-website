@@ -528,6 +528,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-11-algebraic-fractions.webp',
     added: '2026-12-13',
   },
+  {
+    slug: 'year-7-simple-equations',
+    title: 'Year 7 Simple Equations',
+    year: 7,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 11 to 12.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on one-step and two-step equations, brackets, letters on both sides, forming and solving equations from word problems (including a rectangle perimeter, angles on a straight line, ages and stickers), and reasoning (explaining a mistake, checking a solution, writing equations with a given solution, and a square and triangle with the same perimeter). Full answers and working on page 3.',
+    pages: 3,
+    sizeLabel: '0.3 MB',
+    file: '/downloads/year-7-simple-equations-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-7-simple-equations.webp',
+    added: '2026-12-17',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
