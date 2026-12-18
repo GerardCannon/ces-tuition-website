@@ -542,6 +542,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-7-simple-equations.webp',
     added: '2026-12-17',
   },
+  {
+    slug: 'year-8-angles-in-polygons',
+    title: 'Year 8 Angles in Polygons',
+    year: 8,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 12 to 13.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on angles in triangles and quadrilaterals, interior angle sums using (n − 2) × 180°, exterior and interior angles of regular polygons (including finding the number of sides), missing angles in irregular polygons such as pentagons and hexagons (with accurate diagrams), and reasoning. Full answers and working on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-8-angles-in-polygons-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-8-angles-in-polygons.webp',
+    added: '2026-12-18',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
