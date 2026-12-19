@@ -556,6 +556,20 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-8-angles-in-polygons.webp',
     added: '2026-12-18',
   },
+  {
+    slug: 'year-9-probability',
+    title: 'Year 9 Probability',
+    year: 9,
+    subject: 'Maths',
+    note: 'Key Stage 3, ages 13 to 14.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on the probability scale, P(not A) = 1 − P(A), mutually exclusive events that add up to 1, sample spaces for two events (coins and two dice), two-way tables, Venn diagrams, relative frequency, expected outcomes and reasoning. Full answers and working on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-9-probability-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-9-probability.webp',
+    added: '2026-12-19',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
