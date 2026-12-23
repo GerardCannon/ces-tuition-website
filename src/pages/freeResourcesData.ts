@@ -585,6 +585,21 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-10-quadratics.webp',
     added: '2026-12-20',
   },
+  {
+    slug: 'year-12-integration',
+    title: 'Year 12 Integration: Powers of x, Finding the Constant and Areas',
+    year: 12,
+    subject: 'Maths',
+    examBoards: ['Cambridge', 'Edexcel', 'OxfordAQA'],
+    note: 'International A Level Maths.',
+    inside:
+      'Inside: worked examples and 20 questions on integration as the reverse of differentiation, integrating powers of x with + c, rewriting roots, fractions and brackets before integrating, finding the constant from a point on the curve, definite integrals and the area between a curve and the x-axis, including a region below the axis, ending with an exam-style question. Full answers on page 3.',
+    pages: 3,
+    sizeLabel: '0.3 MB',
+    file: '/downloads/year-12-integration-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-12-integration.webp',
+    added: '2026-12-23',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
