@@ -570,6 +570,21 @@ export const freeResources: readonly FreeResource[] = [
     thumb: '/downloads/thumbs/year-9-probability.webp',
     added: '2026-12-19',
   },
+  {
+    slug: 'year-10-quadratics',
+    title: 'Year 10 Quadratics',
+    year: 10,
+    subject: 'Maths',
+    examBoards: ['Cambridge', 'Edexcel', 'OxfordAQA'],
+    note: 'IGCSE Maths.',
+    inside:
+      'Inside: key ideas and 28 questions from Bronze to Gold on expanding double brackets, factorising and solving x² + bx + c (including the difference of two squares), factorising and solving ax² + bx + c, rearranging to = 0, completing the square and the minimum value, the quadratic formula and when there are no real solutions, and problem solving with a rectangle\'s area, Pythagoras\' theorem and a ball thrown upwards. Full answers and working on page 3.',
+    pages: 3,
+    sizeLabel: '0.4 MB',
+    file: '/downloads/year-10-quadratics-ces-tuition.pdf',
+    thumb: '/downloads/thumbs/year-10-quadratics.webp',
+    added: '2026-12-20',
+  },
 ]
 
 // Every thumbnail is 480x680 so cards line up and reserve their space.
